@@ -1,0 +1,14 @@
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP06\Part 01\bin\Debug\net10.0\Part 01.exe
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP06\Part 01\bin\Debug\net10.0\Part 01.deps.json
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP06\Part 01\bin\Debug\net10.0\Part 01.runtimeconfig.json
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP06\Part 01\bin\Debug\net10.0\Part 01.dll
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP06\Part 01\bin\Debug\net10.0\Part 01.pdb
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP06\Part 01\obj\Debug\net10.0\Part 01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP06\Part 01\obj\Debug\net10.0\Part 01.AssemblyInfoInputs.cache
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP06\Part 01\obj\Debug\net10.0\Part 01.AssemblyInfo.cs
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP06\Part 01\obj\Debug\net10.0\Part 01.csproj.CoreCompileInputs.cache
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP06\Part 01\obj\Debug\net10.0\Part 01.dll
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP06\Part 01\obj\Debug\net10.0\refint\Part 01.dll
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP06\Part 01\obj\Debug\net10.0\Part 01.pdb
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP06\Part 01\obj\Debug\net10.0\Part 01.genruntimeconfig.cache
+C:\Users\mezoz\Downloads\learn\Route\OOP\assignment\OOP06\Part 01\obj\Debug\net10.0\ref\Part 01.dll
